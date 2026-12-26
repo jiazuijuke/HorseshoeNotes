@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 温暖纸质感主题色：暖米白底 + 墨棕 -->
+    <style name="Theme.ShiGuang" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#FAF6EF</item>
+        <item name="android:navigationBarColor">#FAF6EF</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">#FAF6EF</item>
+    </style>
+</resources>

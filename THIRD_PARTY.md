@@ -1,0 +1,79 @@
+# 第三方软件说明 · v1.5.2
+
+应用使用 AndroidX（含 Compose、Room、Navigation）、Kotlin、JetBrains 注解、kotlinx 协程与序列化、Guava ListenableFuture。相关权利归各项目贡献者。下列 release 运行时制品适用 Apache License 2.0，全文见 Apache-2.0.txt。应用自身的 MIT 许可不替代第三方许可。
+
+清单根据 releaseRuntimeClasspath 已解析制品和对应 POM 整理，包含传递依赖。校验值对应构建输入，R8 会裁剪未使用的代码。[ListenableFuture 的许可信息](https://central.sonatype.com/artifact/com.google.guava/listenablefuture/1.0)来自其父项目。源码中另含 Gradle 8.7 Wrapper，仅用于构建，按 Apache License 2.0 分发，原脚本版权声明保留，见 Gradle-NOTICE.txt 与 [Gradle 校验页](https://gradle.org/release-checksums/)。
+
+| Maven 坐标 | 制品 SHA-256 |
+| --- | --- |
+| androidx.activity:activity-compose:1.9.1 | 9406657a7540436dfd950533f10dc1c4641f7f48dba4f8d5ad67fa9891fe2eb4 |
+| androidx.activity:activity-ktx:1.9.1 | 9de8f7238206325cfd195c0f8667087646c7057c923a3ff156602da2568d553f |
+| androidx.activity:activity:1.9.1 | 39530cfc0b8ff3a593b6c94b42b12780bbae2a8f5ac70e7698c43734861de7f5 |
+| androidx.annotation:annotation-experimental:1.4.1 | 6bd4c7c7476f8260cd3bdbb81183583e93fc9f790c27dea7dc314181cbf87aa0 |
+| androidx.annotation:annotation-jvm:1.8.1 | 9aab326d9492800991854360ac248f493ce7f7c3183519309b78ace9e240f6f6 |
+| androidx.arch.core:core-common:2.2.0 | 65308a06b1c00ee186cb9e19321383f043b993813f1522c47f4a3e3303bdba41 |
+| androidx.arch.core:core-runtime:2.2.0 | a1be5e0caa2b07623862af6ae21b3ab0718123245184d0e30dea81b53f990a47 |
+| androidx.autofill:autofill:1.0.0 | c9468f56e05006ea151a426c54957cd0799b8b83a579d2846dd22061f33e5ecd |
+| androidx.collection:collection-jvm:1.4.4 | 539a43428df8a337622fb781401f5f0cdcd52d8b3615f0085af51c90002ff333 |
+| androidx.collection:collection-ktx:1.4.4 | c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3 |
+| androidx.compose.animation:animation-android:1.7.2 | cbd5746f38201f19511c4afc99311c646647b2bed1f902ec677d3e17d83576da |
+| androidx.compose.animation:animation-core-android:1.7.2 | a44134a34b934b75e93a06b4605a581073902f7d232a167fd1446c95200b5c4d |
+| androidx.compose.foundation:foundation-android:1.7.2 | 93c53326154ea17b4d8c3e04b54361da1e1715bc9b40461a44ffc23b37227a87 |
+| androidx.compose.foundation:foundation-layout-android:1.7.2 | 1cbdce4b394da76b0f98ff8d31a3613c4ec355c9198cfe4d8c06bb02f7b76b38 |
+| androidx.compose.material3:material3-android:1.3.0 | f31bdb820587c099b94662e6eacd428f42c9211ed60c45b11775630ec9eea791 |
+| androidx.compose.material:material-icons-core-android:1.7.2 | dedfed0494094de997ba3211db51f4e7c08f1091acddb4dbc96f1d8e37e3fcf9 |
+| androidx.compose.material:material-icons-extended-android:1.7.2 | cb4abd93d9919c4a4d05b0a4978120a45723cf22434f7c814de65379e7f1c4e1 |
+| androidx.compose.material:material-ripple-android:1.7.2 | 7aa14b51938e7c3c9b01014738441f5a1afb1fd2ca2c9ff18f265b87fe5b459c |
+| androidx.compose.runtime:runtime-android:1.7.2 | 73194329551f42b198ba6a1014905e1489bcaab7b03b2d5048c9515ef5a53f97 |
+| androidx.compose.runtime:runtime-saveable-android:1.7.2 | f2b328e9e6bfaed86b71a5376f86a87e5ff2664a326e2eebdb0d8ff3bbc76e08 |
+| androidx.compose.ui:ui-android:1.7.2 | afda21110b8f326848d3327f7a6c8c246a1439e259aaace0b28fc7cc1953cdc3 |
+| androidx.compose.ui:ui-geometry-android:1.7.2 | 2561583e53c45c4a3393c62458f7923c3cd1fe6f05b3695876419f64482bffc7 |
+| androidx.compose.ui:ui-graphics-android:1.7.2 | 92e8c6bfef2b3625c7ecd559582a033390bdf300255c988b5d19db95c8a476e3 |
+| androidx.compose.ui:ui-text-android:1.7.2 | 0c8304398a07aa0821a640b193d2f57f564c0aa2343b8d05c53bcec3f914e029 |
+| androidx.compose.ui:ui-tooling-preview-android:1.7.2 | 959409b04ab8d77864335c7fe9cb761d3ef8a045bc46cff08b02013f5a954b4e |
+| androidx.compose.ui:ui-unit-android:1.7.2 | a345ebe025d749f6bb34629aed7bb6a493bffafe58eb86bb7fea5b268f169e92 |
+| androidx.compose.ui:ui-util-android:1.7.2 | 9fedb2ba3a6bfb5f81084ab215653eb908ded1c2ab9e67f373dfd00465e1240b |
+| androidx.concurrent:concurrent-futures:1.1.0 | 0ce067c514a0d1049d1bebdf709e344ed3266fe9744275682937cdcb13334e9e |
+| androidx.core:core-ktx:1.13.1 | 19ba50d094c7368ede1b4ccf1195ceb83e35970736593f823e5af716f8d05d70 |
+| androidx.core:core:1.13.1 | 2c27de199535675005553066597a4b20fa1eea7c228ab4ef6b32b5fe39ca1f59 |
+| androidx.core:core:1.13.1 | 2c27de199535675005553066597a4b20fa1eea7c228ab4ef6b32b5fe39ca1f59 |
+| androidx.customview:customview-poolingcontainer:1.0.0 | 3584102fc49bf399c56e3b7be4bfe12000c46112320cd8cf85cc0a8f93f3e752 |
+| androidx.emoji2:emoji2:1.3.0 | 2bf23818b23a996ddaa1b5fd5bb32129daff6bbb2dce15166e2fccdd2010b1a5 |
+| androidx.graphics:graphics-path:1.0.1 | 8ca4032b6d79b351f0b59ad4b580eddbb9423e1652f7c958830687f1eee2ec03 |
+| androidx.interpolator:interpolator:1.0.0 | 33193135a64fe21fa2c35eec6688f1a76e512606c0fc83dc1b689e37add7732a |
+| androidx.lifecycle:lifecycle-common-java8:2.8.4 | c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3 |
+| androidx.lifecycle:lifecycle-common-jvm:2.8.4 | 61c873a7327c946ec033c310bb98f3f92eeabcede0e1a5200ab8a1896483c7bf |
+| androidx.lifecycle:lifecycle-livedata-core:2.8.4 | 651f6d63e129e0be664a537bf79461848d384ef88ce46d4d575537da42e831d7 |
+| androidx.lifecycle:lifecycle-process:2.8.4 | 98f9eb84b2750add14c43d6daae70678c13e20111292945f36af74199ae8469b |
+| androidx.lifecycle:lifecycle-runtime-android:2.8.4 | 51de43d050709a1261204b67f5554d28b76bd7f01893a55debf7ad05cd2f4b44 |
+| androidx.lifecycle:lifecycle-runtime-compose-android:2.8.4 | 9017b94065dea71d730a2505d51da199b1351c4cd9c4899bc38bfc39eeaf484e |
+| androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.4 | be3258f14ab166c7cd3bcd983ecde6cb226f9dc510e94a7d5f866252ccc16cde |
+| androidx.lifecycle:lifecycle-viewmodel-android:2.8.4 | 6cfb15c56ae66279884be033a686fab068deae6856e497261057ad36458a7471 |
+| androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.4 | b2eecce2f01c3db9ce7d92b6b17219d756f7e8ba66debd965d7df313918dbe9a |
+| androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.4 | ded10d9bf88ce360c4af744702b8457985830f5ce0df165aaf068d0021726c4c |
+| androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.4 | 8357a7f75f1131d0487a116df67ffc2404043b916cf57a5a8886d6e861b95461 |
+| androidx.navigation:navigation-common-ktx:2.7.7 | 859bfc92d936fbaf87173f57b5b918c552fadd5c5a931efe16d78e9ad865b6b7 |
+| androidx.navigation:navigation-common:2.7.7 | 39d9bd3bf88185bad78aaed01d8893f375dc9f0e699e5097ff6441a2dd8aaf29 |
+| androidx.navigation:navigation-compose:2.7.7 | f505aee98afa24faaba36e0aa2f8cbe9b7a58008ba2a03286a0b7a1e68ee277f |
+| androidx.navigation:navigation-runtime-ktx:2.7.7 | ad40c4adae848076fef41b747499a1050f4552539c0f42b74765e43a77deaeda |
+| androidx.navigation:navigation-runtime:2.7.7 | 0b5e075287203a36f46afb4ceda3964768a278c9b36768e4b8cbb294ef01d4f4 |
+| androidx.profileinstaller:profileinstaller:1.3.1 | d0e402ec31f24028a1dc7eb6a0a3f9d9635c1459392cd734396343b73d673948 |
+| androidx.room:room-common:2.6.1 | 99326d3eeca4a64671bc8802f1e45f4e6b348e8c7faba230c3854d316809ffcf |
+| androidx.room:room-ktx:2.6.1 | da4c0cba7efcafa29fbeab1db41984238f25c1a33612c1d60d63b995968d70ca |
+| androidx.room:room-runtime:2.6.1 | 69624fd7add6ce5bfcc12362cd427341d2910e277ed5a6fcc46132a4899114d0 |
+| androidx.savedstate:savedstate-ktx:1.2.1 | 8553f87e7136c24ec5243560f48f1c32cba56daa77722f89589a5cafcb8f7894 |
+| androidx.savedstate:savedstate:1.2.1 | 21a7d4bcf6bdb94ad7b9283801529300b4fbb8808ca4f191e0cdce6fd8e4705a |
+| androidx.sqlite:sqlite-framework:2.4.0 | ca6e503322b2e60374c2b36c95c50b16709d9388fe36e80fb23de1fbf7a6eb95 |
+| androidx.sqlite:sqlite:2.4.0 | bb7fa113112f7e4857496e222e3051d73a910add74bf40761e1bdae55b0216af |
+| androidx.startup:startup-runtime:1.1.1 | e0a6329a371262fe4c450372b70fdaf33b769ef6917094723787cfce896b1dd3 |
+| androidx.tracing:tracing:1.0.0 | 07b8b6139665b884a162eccf97891ca50f7f56831233bf25168ae04f7b568612 |
+| androidx.versionedparcelable:versionedparcelable:1.1.1 | 57e8d93260d18d5b9007c9eed3c64ad159de90c8609ebfc74a347cbd514535a4 |
+| com.google.guava:listenablefuture:1.0 | e4ad7607e5c0477c6f890ef26a49cb8d1bb4dffb650bab4502afee64644e3069 |
+| org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.22 | 055f5cb24287fa106100995a7b47ab92126b81e832e875f5fa2cf0bd55693d0b |
+| org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.22 | 4198b0eaf090a4f25b6f7e5a59581f4314ba8c9f6cd1d13ee9d348e65ed8f707 |
+| org.jetbrains.kotlin:kotlin-stdlib:1.9.24 | 858b902696da9cf585ab9d98ffc1c2712269828354dfe9107e3711b084a36468 |
+| org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1 | a134dacf4e6578b29b32e97aa50548d09cb45e3cb3551ce77ac27e55e265d8f5 |
+| org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.8.1 | f3d4f5de1c391bbcc20f3b3435ccbac013521e76b6902d7d59635ec15c1f797e |
+| org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.6.3 | 29c821a8d4e25cbfe4f2ce96cdd4526f61f8f4e69a135f9612a34a81d93b65f1 |
+| org.jetbrains.kotlinx:kotlinx-serialization-json-jvm:1.6.3 | d3234179bcff1886d53d67c11eca47f7f3cf7b63c349d16965f6db51b7f3dd9a |
+| org.jetbrains:annotations:23.0.0 | 7b0f19724082cbfcbc66e5abea2b9bc92cf08a1ea11e191933ed43801eb3cd05 |

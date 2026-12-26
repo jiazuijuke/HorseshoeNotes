@@ -1,0 +1,15 @@
+.gradle/
+build/
+local.properties
+build-local.properties
+*.keystore
+*.jks
+env/
+dist/
+tools/__pycache__/
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
